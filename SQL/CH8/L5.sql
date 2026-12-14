@@ -1,0 +1,6 @@
+/*
+SQL can only operate on data stored in tables
+
+False 
+
+*/
