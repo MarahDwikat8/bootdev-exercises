@@ -1,0 +1,6 @@
+/*
+We can retrieve the same records with a RIGHT JOIN and a LEFT JOIN by...
+
+flipping the position of the tables in the join statement
+
+*/
